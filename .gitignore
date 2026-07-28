@@ -11,10 +11,11 @@ target/
 # Local editor and OS files
 .DS_Store
 Thumbs.db
-.vscode/
 .idea/
 *.swp
 *.swo
 *~
 *.profraw
 *.profdata
+config.bat
+node_modules
